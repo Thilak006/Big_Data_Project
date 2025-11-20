@@ -1,0 +1,14 @@
+	
+C:\Users\thila\Documents\1>Rscript "C:/Users/thila/Desktop/BigData/reducer.R" 	
+ 	 NA 
+C:\Users\thila\Documents\1>Rscript "C:/Users/thila/Desktop/BigData/mapper.R"  	 NA 
+collision issue  	 985 
+engine lost  	 4948 
+fuel issue  	 127 
+landing issue  	 2940 
+loss of  	 1248 
+lost power  	 4948 
+maintenance failure  	 527 
+of control  	 1248 
+pilot failed  	 8167 
+weather related  	 1228 

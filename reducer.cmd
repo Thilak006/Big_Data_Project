@@ -1,0 +1,1 @@
+Rscript "C:/Users/thila/Desktop/BigData/reducer.R"
