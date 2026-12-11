@@ -1,4 +1,4 @@
-# Big Data Project
+# SkyScanner AI – Aviation Analytics & Big Data Platform
 
 This project contains R scripts for analyzing flight activity data and performing various data processing tasks using MapReduce and Apriori algorithms.
 
